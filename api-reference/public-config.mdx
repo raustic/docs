@@ -1,0 +1,19 @@
+---
+title: "GET /api/v1/system/public-config"
+description: "Single source of truth for live pricing tiers, currencies, feature flags, and official contact emails."
+---
+
+Returns public runtime configuration for Web and Mobile clients.
+
+```bash
+curl https://propertyrock.in/api/v1/system/public-config
+```
+
+## Key Response Fields
+- `version` — active platform version
+- `environment` — `Production` or `Staging`
+- `status` — `OPERATIONAL`
+- `activeSla` — current processing SLA target
+- `plans` — live pricing for `free`, `pro`, `enterprise`, and `single` across `INR`, `USD`, and `AED`
+- `featureFlags` — dynamic kill-switch flags (`cadToGisEnabled`, `mapStudioEnabled`, `bim3dViewerEnabled`, `ifc4ExportEnabled`, `clashAuditEnabled`, `rockyAiEnabled`, `paymentsEnabled`, `googleAuthEnabled`)
+- `supportEmail`, `billingEmail`, `legalEmail` — official `@propertyrock.in` contact addresses

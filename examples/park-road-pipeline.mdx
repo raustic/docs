@@ -1,0 +1,13 @@
+---
+title: "Example: Park Road Water Pipeline (0+000 to 0+500)"
+description: "End-to-end example showing CAD-to-GIS, 3D .IFC4 inspection, and field verification."
+---
+
+## Scenario
+A 500 m municipal water pipeline upgrade (`0+000` to `0+500`) along a 7 m carriageway with road restoration.
+
+## Step-by-Step Workflow
+1. **CAD-to-GIS:** Upload the `.DXF` layout (`W-PIPE`, `W-VALVE`, `RESTORE` layers), verify the local CRS (e.g. UTM `EPSG:32643`), and export `.GeoJSON`.
+2. **Revision Check:** Compare updated pipe diameters (`200 mm` → `250 mm` at `0+250–0+350`) and newly added isolation valve `V-030` at `0+300`.
+3. **Clash & BOQ Review:** Verify clearance near existing sewer crossings (`0+150`) in the 3D `.IFC4` viewer and recheck pipe, valve, and road restoration quantities.
+4. **Field Sign-Off:** Capture GPS & photo evidence on Android before final engineer approval.

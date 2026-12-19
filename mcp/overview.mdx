@@ -1,0 +1,21 @@
+---
+title: "PropertyRock MCP Ecosystem"
+description: "Connect AI assistants (Claude, Cursor, Antigravity) to PropertyRock AI via Model Context Protocol (MCP)."
+---
+
+PropertyRock AI supports the **Model Context Protocol (MCP)** so AI coding assistants and enterprise agents can query documentation and structured platform metadata safely.
+
+## 1. Built-in Docs MCP
+When hosted on Mintlify, your AI client can connect directly to:
+```text
+https://docs.propertyrock.in/mcp
+```
+
+## 2. PropertyRock Tools MCP *(Phase 2 — Read-Only & Draft-Only)*
+Planned starter tools exposed via the lightweight **`propertyrock-mcp`** server:
+- `get_public_config()` — live plans, currencies, feature flags, and SLA
+- `list_sectors_and_formats()` — 7 supported sectors and export formats
+- `check_service_health()` — operational status check
+- `draft_cad_to_gis_plan()` — structured workflow checklist (no silent fallbacks)
+
+For enterprise MCP integration inquiries, contact `sales@propertyrock.in`.

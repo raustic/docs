@@ -1,73 +1,70 @@
 {
-  "$schema": "https://mintlify.com/docs.json",
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "PropertyRock AI",
   "theme": "mint",
-  "version": 2,
-  "name": "Mintlify Starter Kit",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#38BDF8",
+    "light": "#7DD3FC",
+    "dark": "#0284C7",
+    "background": {
+      "light": "#FFFFFF",
+      "dark": "#050811"
+    }
   },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
+  "topbarLinks": [
+    {
+      "name": "Support",
+      "url": "mailto:support@propertyrock.in"
+    },
+    {
+      "name": "Pricing",
+      "url": "https://propertyrock.in/pricing"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Launch App",
+    "url": "https://propertyrock.in/login"
+  },
+  "navigation": [
+    {
+      "group": "Get Started",
+      "pages": [
+        "introduction",
+        "quickstart",
+        "android-field-app"
+      ]
+    },
+    {
+      "group": "User Manuals",
+      "pages": [
+        "engines/cad-to-gis",
+        "engines/satellite-map-studio",
+        "engines/ifc4-bim-viewer",
+        "engines/rocky-ai"
+      ]
+    },
+    {
+      "group": "Sector Use Cases",
+      "pages": [
+        "sectors/real-estate",
+        "sectors/apartment",
+        "sectors/solar-epc",
+        "sectors/roads-bridges",
+        "sectors/mining",
+        "sectors/pipelines",
+        "sectors/telecom-5g"
+      ]
+    },
+    {
+      "group": "Worked Examples",
+      "pages": [
+        "examples/park-road-pipeline"
       ]
     }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
-  },
+  ],
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "website": "https://propertyrock.in"
     }
   }
 }
