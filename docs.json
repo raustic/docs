@@ -1,67 +1,65 @@
 {
-  "$schema": "https://mintlify.com/schema.json",
-  "name": "PropertyRock AI",
+  "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
+  "name": "PropertyRock AI",
   "colors": {
     "primary": "#38BDF8",
     "light": "#7DD3FC",
-    "dark": "#0284C7",
-    "background": {
-      "light": "#FFFFFF",
-      "dark": "#050811"
+    "dark": "#0284C7"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "quickstart",
+          "android-field-app"
+        ]
+      },
+      {
+        "group": "User Manuals",
+        "pages": [
+          "engines/cad-to-gis",
+          "engines/satellite-map-studio",
+          "engines/ifc4-bim-viewer",
+          "engines/rocky-ai"
+        ]
+      },
+      {
+        "group": "Sector Use Cases",
+        "pages": [
+          "sectors/real-estate",
+          "sectors/apartment",
+          "sectors/solar-epc",
+          "sectors/roads-bridges",
+          "sectors/mining",
+          "sectors/pipelines",
+          "sectors/telecom-5g"
+        ]
+      },
+      {
+        "group": "Worked Examples",
+        "pages": [
+          "examples/park-road-pipeline"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:support@propertyrock.in"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Launch App",
+      "href": "https://propertyrock.in/login"
     }
   },
-  "topbarLinks": [
-    {
-      "name": "Support",
-      "url": "mailto:support@propertyrock.in"
-    },
-    {
-      "name": "Pricing",
-      "url": "https://propertyrock.in/pricing"
-    }
-  ],
-  "topbarCtaButton": {
-    "name": "Launch App",
-    "url": "https://propertyrock.in/login"
-  },
-  "navigation": [
-    {
-      "group": "Get Started",
-      "pages": [
-        "introduction",
-        "quickstart",
-        "android-field-app"
-      ]
-    },
-    {
-      "group": "User Manuals",
-      "pages": [
-        "engines/cad-to-gis",
-        "engines/satellite-map-studio",
-        "engines/ifc4-bim-viewer",
-        "engines/rocky-ai"
-      ]
-    },
-    {
-      "group": "Sector Use Cases",
-      "pages": [
-        "sectors/real-estate",
-        "sectors/apartment",
-        "sectors/solar-epc",
-        "sectors/roads-bridges",
-        "sectors/mining",
-        "sectors/pipelines",
-        "sectors/telecom-5g"
-      ]
-    },
-    {
-      "group": "Worked Examples",
-      "pages": [
-        "examples/park-road-pipeline"
-      ]
-    }
-  ],
   "footer": {
     "socials": {
       "website": "https://propertyrock.in"
